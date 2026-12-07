@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shubham_Bhattacharya_Solutions_Implementation_Engineer</title>
+  <style>
+    @page {
+      margin: 0.42in 0.5in;
+      size: letter;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      background: #ffffff;
+    }
+
+    body {
+      font-family: Calibri, 'Segoe UI', Arial, Helvetica, sans-serif;
+      font-size: 9.5pt;
+      line-height: 1.34;
+      color: #000000;
+      max-width: 8.5in;
+      margin: 0 auto;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+      font-variant-ligatures: none;
+    }
+
+    /* HEADER */
+    .header {
+      text-align: center;
+      margin-bottom: 4px;
+    }
+
+    h1 {
+      font-size: 18pt;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #000000;
+      margin-bottom: 2px;
+      letter-spacing: 0.3px;
+    }
+
+    .subtitle {
+      font-size: 10.5pt;
+      font-weight: 700;
+      line-height: 1.25;
+      color: #000000;
+      margin-bottom: 3px;
+    }
+
+    .contact {
+      font-size: 8.6pt;
+      line-height: 1.38;
+      color: #000000;
+    }
+
+    .contact a {
+      color: #000000;
+      text-decoration: underline;
+      text-decoration-thickness: 0.75px;
+      text-underline-offset: 2px;
+    }
+
+    .availability {
+      font-size: 8.6pt;
+      font-weight: 700;
+      color: #000000;
+      display: inline-block;
+      margin-top: 1px;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #000000;
+      margin: 6px 0 8px 0;
+    }
+
+    /* SECTION TITLES */
+    .section-title {
+      font-size: 10pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      text-align: center;
+      letter-spacing: 0.8px;
+      margin-top: 9px;
+      margin-bottom: 5px;
+      color: #000000;
+    }
+
+    /* SKILLS */
+    .skills {
+      margin-bottom: 4px;
+    }
+
+    .skill-row {
+      display: flex;
+      align-items: baseline;
+      font-size: 9pt;
+      line-height: 1.32;
+      margin-bottom: 2.5px;
+      color: #000000;
+    }
+
+    .skill-cat {
+      font-weight: 700;
+      color: #000000;
+      width: 122px;
+      flex-shrink: 0;
+    }
+
+    .skill-val {
+      color: #000000;
+    }
+
+    /* PROJECTS */
+    .project {
+      margin-bottom: 7.5px;
+    }
+
+    .project-header {
+      margin-bottom: 1.5px;
+    }
+
+    .project-title-line {
+      font-size: 9.5pt;
+      line-height: 1.3;
+    }
+
+    .project-name {
+      font-weight: 700;
+      color: #000000;
+    }
+
+    .project-stack {
+      font-size: 8.8pt;
+      font-style: italic;
+      color: #000000;
+    }
+
+    .project-meta {
+      font-size: 8.8pt;
+      color: #000000;
+      white-space: nowrap;
+    }
+
+    .project-links {
+      font-size: 8.5pt;
+      line-height: 1.25;
+      margin-bottom: 2.5px;
+      color: #000000;
+    }
+
+    .project-links a {
+      color: #000000;
+      text-decoration: underline;
+      text-decoration-thickness: 0.75px;
+      text-underline-offset: 1.5px;
+    }
+
+    ul {
+      margin: 2px 0 0 15px;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 2.5px;
+      font-size: 9.3pt;
+      line-height: 1.32;
+      color: #000000;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    b, strong {
+      font-weight: 700;
+      color: #000000;
+    }
+
+    .nw {
+      white-space: nowrap;
+    }
+
+    /* EDUCATION */
+    .edu-item {
+      margin-top: 2px;
+    }
+
+    .edu-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 9.5pt;
+      line-height: 1.3;
+    }
+
+    .edu-title {
+      font-size: 9.5pt;
+      font-weight: 700;
+      color: #000000;
+    }
+
+    .edu-date {
+      font-size: 9pt;
+      white-space: nowrap;
+      color: #000000;
+    }
+
+    .edu-location {
+      font-size: 9pt;
+      font-style: italic;
+      margin-top: 1px;
+      line-height: 1.28;
+      color: #000000;
+    }
+
+    .edu-detail {
+      font-size: 9pt;
+      margin-top: 1.5px;
+      line-height: 1.3;
+      color: #000000;
+    }
+
+    @media print {
+      body {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .section-title {
+        page-break-after: avoid;
+      }
+      .project, .edu-item {
+        page-break-inside: avoid;
+      }
+    }
+
+    @media screen and (max-width: 680px) {
+      body {
+        font-size: 14px;
+        padding: 16px;
+        max-width: 100%;
+        word-break: break-word;
+      }
+      h1 { font-size: 22px; }
+      .subtitle { font-size: 14px; }
+      .contact, .skill-row, li { font-size: 13px; }
+      .skill-row { display: block; }
+      .skill-cat { display: block; width: auto; margin-bottom: 2px; }
+      .edu-header { flex-direction: column; gap: 2px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="header">
+    <h1>Shubham Bhattacharya</h1>
+    <div class="subtitle">Solutions &amp; Implementation Engineer &mdash; Full-Stack, API Integrations &amp; Customer Solutions</div>
+    <div class="contact">
+      shubhambhattacharya107@gmail.com | +91-9155252394 | Vadodara, Gujarat, India<br>
+      <a href="https://github.com/shubhambhattacharya-dev" target="_blank">github.com/shubhambhattacharya-dev</a> |
+      <a href="https://linkedin.com/in/shubhambhattadev" target="_blank">linkedin.com/in/shubhambhattadev</a> |
+      <a href="https://shubhambhattacharya.dev/" target="_blank">shubhambhattacharya.dev</a><br>
+      <span class="availability">Available Immediately (Full-time / Trial-to-Hire) &middot; Dec 2026 Grad &middot; Open to relocate / remote</span>
+    </div>
+  </div>
+
+  <hr>
+
+  <h2 class="section-title">SKILLS</h2>
+
+  <div class="skills">
+    <div class="skill-row"><span class="skill-cat">Solutions &amp; APIs:</span><span class="skill-val">REST APIs, Webhooks, OAuth2, Idempotency Keys, Postman, cURL, SSE, Signed Sessions (httpOnly)</span></div>
+    <div class="skill-row"><span class="skill-cat">Onboarding &amp; Docs:</span><span class="skill-val">Zod API Schemas, Operations Runbooks, Deployment Checklists, Demo Walkthroughs</span></div>
+    <div class="skill-row"><span class="skill-cat">Languages:</span><span class="skill-val">TypeScript (Strict), JavaScript (Node.js, Bun), SQL, Bash, HTML/CSS</span></div>
+    <div class="skill-row"><span class="skill-cat">Backend &amp; AI:</span><span class="skill-val">Express 5, Fastify 5, Next.js, React, PostgreSQL, pgvector, Prisma, Redis, BullMQ, Golden Evals, Langfuse</span></div>
+    <div class="skill-row"><span class="skill-cat">Tests &amp; Infra:</span><span class="skill-val">Vitest, Bun Test, GitHub Actions CI/CD, Docker Compose, Vercel, Render, Pino</span></div>
+    <div class="skill-row"><span class="skill-cat">Fundamentals:</span><span class="skill-val">Data Structures &amp; Algorithms, DBMS, OS, Networks</span></div>
+  </div>
+
+  <h2 class="section-title">PROJECTS</h2>
+
+  <!-- PROJECT 1: PAYGUARD -->
+  <div class="project">
+    <div class="project-header">
+      <div class="project-title-line">
+        <span class="project-name">PayGuard &mdash; AI Payment &amp; Policy Gateway</span> <span class="project-stack">(TypeScript, Node.js, Next.js 15, PostgreSQL, PayPal Orders v2, Zod, Gemini, Groq)</span> <span class="project-meta">&mdash; Oct&ndash;Nov 2026</span>
+      </div>
+    </div>
+    <div class="project-links">
+      <a href="https://github.com/shubhambhattacharya-dev/PayGuard" target="_blank">github.com/shubhambhattacharya-dev/PayGuard</a> |
+      <a href="https://pay-guard-ten.vercel.app/payments" target="_blank">Live Demo</a>
+    </div>
+    <ul>
+      <li><b>PayPal API &amp; retry safety</b> &mdash; integrated PayPal Orders v2 with OAuth2 token caching, 401/429 retries, and idempotency keys to prevent duplicate charges.</li>
+      <li><b>Policy-gated approvals</b> &mdash; auto-approves verified vendor invoices &le; US$100 and routes orders &gt; US$100 to <b>single-use QR approval</b> before capture.</li>
+      <li><b>Audit ledger &amp; runbook</b> &mdash; built an <span class="nw">integer-cents</span> PostgreSQL ledger (<span class="nw">SELECT FOR UPDATE</span>), webhook verification, and an ops runbook; <b>164 CI tests + 18/18 golden evals</b>.</li>
+    </ul>
+  </div>
+
+  <!-- PROJECT 2: CONTRACTLENS -->
+  <div class="project">
+    <div class="project-header">
+      <div class="project-title-line">
+        <span class="project-name">ContractLens &mdash; Grounded Contract Analyser</span> <span class="project-stack">(TypeScript, Express 5, Next.js 14, Redis, Zod, Groq, Gemini, Langfuse)</span> <span class="project-meta">&mdash; Sep&ndash;Oct 2026</span>
+      </div>
+    </div>
+    <div class="project-links">
+      <a href="https://github.com/shubhambhattacharya-dev/agentic-contract-analyser" target="_blank">github.com/shubhambhattacharya-dev/agentic-contract-analyser</a> |
+      <a href="https://agentic-contract-analyser-xbni.vercel.app/" target="_blank">Live Demo</a>
+    </div>
+    <ul>
+      <li><b>Exact source verification</b> &mdash; matches every AI claim to exact source text positions (<span class="nw">Intl.Segmenter</span>) and drops unverified quotes.</li>
+      <li><b>Contract diffing &amp; audit logs</b> &mdash; compares numeric clauses across contracts using hybrid BM25 + vector search, Groq-to-Gemini failover, and Langfuse tracing.</li>
+      <li><b>Deployment &amp; handoff</b> &mdash; deployed Next.js (Vercel) + Express (Render) with Redis rate limits, async 202 queues, a setup checklist, and demo script; <b>318 Vitest tests</b>.</li>
+    </ul>
+  </div>
+
+  <!-- PROJECT 3: RAG CHAT -->
+  <div class="project">
+    <div class="project-header">
+      <div class="project-title-line">
+        <span class="project-name">RAG Chat &mdash; Grounded Document Intelligence</span> <span class="project-stack">(Bun, Fastify, TypeScript, PostgreSQL, pgvector, BullMQ, Redis, Gemini, Groq, SSE)</span> <span class="project-meta">&mdash; Jul&ndash;Sep 2026</span>
+      </div>
+    </div>
+    <div class="project-links">
+      <a href="https://github.com/shubhambhattacharya-dev/RagChatBot" target="_blank">github.com/shubhambhattacharya-dev/RagChatBot</a> |
+      <a href="https://ragchatbot-5x9g.onrender.com/" target="_blank">Live Demo</a>
+    </div>
+    <ul>
+      <li><b>Search &amp; refusal gate</b> &mdash; combined PostgreSQL <span class="nw">tsvector</span> + <span class="nw">pgvector</span> search with a 0.5 cosine threshold so weak matches are refused instead of guessed.</li>
+      <li><b>Async ingestion &amp; streaming</b> &mdash; moved heavy file parsing to BullMQ + Redis queues with S3 storage, circuit breakers, and <span class="nw">token-by-token</span> SSE streaming.</li>
+      <li><b>User isolation &amp; <span class="nw">pre-launch</span> evals</b> &mdash; isolated data per <span class="nw">ownerId</span> with signed <span class="nw">httpOnly</span> sessions; <b>14/14 golden evals</b> and <b>235 unit/integration tests</b> passing.</li>
+    </ul>
+  </div>
+
+  <h2 class="section-title">EDUCATION</h2>
+
+  <div class="edu-item">
+    <div class="edu-header">
+      <span class="edu-title">Bachelor of Computer Applications (BCA)</span>
+      <span class="edu-date">Parul University &middot; Dec 2026</span>
+    </div>
+    <div class="edu-location">Vadodara, Gujarat</div>
+    <div class="edu-detail">
+      <b>CGPA: 8.13</b> | First Class with Distinction &middot; Relevant: DBMS, OS, Networks, Software Engineering
+    </div>
+  </div>
+
+</body>
+
+</html>

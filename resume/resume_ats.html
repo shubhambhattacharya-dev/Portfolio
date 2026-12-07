@@ -7,7 +7,7 @@
   <title>Shubham_Bhattacharya_SWE_GenAI</title>
   <style>
     @page {
-      margin: 0.44in 0.5in 0.42in 0.5in;
+      margin: 0.42in 0.5in;
       size: letter;
     }
 
@@ -23,27 +23,29 @@
 
     body {
       font-family: Calibri, 'Segoe UI', Arial, Helvetica, sans-serif;
-      font-size: 9.49pt;
-      line-height: 1.30;
+      font-size: 9.5pt;
+      line-height: 1.34;
       color: #000000;
       max-width: 8.5in;
       margin: 0 auto;
       padding: 0;
       -webkit-font-smoothing: antialiased;
+      font-variant-ligatures: none;
     }
 
     /* HEADER */
     .header {
       text-align: center;
-      margin-bottom: 2px;
+      margin-bottom: 4px;
     }
 
     h1 {
-      font-size: 17.5pt;
+      font-size: 18pt;
       font-weight: 700;
-      line-height: 1.22;
+      line-height: 1.2;
       color: #000000;
-      margin-bottom: 1.5px;
+      margin-bottom: 2px;
+      letter-spacing: 0.3px;
     }
 
     .subtitle {
@@ -51,12 +53,12 @@
       font-weight: 700;
       line-height: 1.25;
       color: #000000;
-      margin-bottom: 2.5px;
+      margin-bottom: 3px;
     }
 
     .contact {
-      font-size: 8.5pt;
-      line-height: 1.32;
+      font-size: 8.6pt;
+      line-height: 1.38;
       color: #000000;
     }
 
@@ -64,11 +66,11 @@
       color: #000000;
       text-decoration: underline;
       text-decoration-thickness: 0.75px;
-      text-underline-offset: 2.5px;
+      text-underline-offset: 2px;
     }
 
     .availability {
-      font-size: 8.5pt;
+      font-size: 8.6pt;
       font-weight: 700;
       color: #000000;
       display: inline-block;
@@ -77,48 +79,51 @@
 
     hr {
       border: none;
-      border-top: 0.75pt solid #000000;
-      margin: 5pt 0 7pt 0;
+      border-top: 1px solid #000000;
+      margin: 6px 0 8px 0;
     }
 
     /* SECTION TITLES */
     .section-title {
-      font-size: 10.0pt;
+      font-size: 10pt;
       font-weight: 700;
       text-transform: uppercase;
       text-align: center;
       letter-spacing: 0.8px;
-      margin-top: 7pt;
-      margin-bottom: 4.5pt;
+      margin-top: 9px;
+      margin-bottom: 5px;
       color: #000000;
     }
 
-    /* SKILLS */
+    /* SKILLS (2-column hanging indent like screenshot) */
     .skills {
-      margin-bottom: 3.5pt;
+      margin-bottom: 4px;
     }
 
     .skill-row {
-      display: block;
-      font-size: 8.74pt;
-      line-height: 1.28;
-      margin-bottom: 2.2pt;
+      display: flex;
+      align-items: baseline;
+      font-size: 9pt;
+      line-height: 1.32;
+      margin-bottom: 2.5px;
       color: #000000;
     }
 
     .skill-cat {
       font-weight: 700;
       color: #000000;
-      margin-right: 4pt;
+      width: 110px;
+      flex-shrink: 0;
     }
 
     .skill-val {
       color: #000000;
+      flex: 1;
     }
 
     /* PROJECTS */
     .project {
-      margin-bottom: 7pt;
+      margin-bottom: 8px;
     }
 
     .project:last-child {
@@ -126,56 +131,57 @@
     }
 
     .project-header {
-      margin-bottom: 0.5pt;
+      margin-bottom: 1px;
     }
 
     .project-title-line {
-      font-size: 9.49pt;
-      line-height: 1.26;
+      font-size: 9.5pt;
+      line-height: 1.3;
     }
 
     .project-name {
-      font-size: 9.49pt;
+      font-size: 9.5pt;
       font-weight: 700;
       color: #000000;
     }
 
     .project-stack {
-      font-size: 8.5pt;
+      font-size: 8.6pt;
       font-style: italic;
       color: #000000;
     }
 
     .project-meta {
-      font-size: 8.5pt;
+      font-size: 8.6pt;
       color: #000000;
+      white-space: nowrap;
     }
 
     .project-links {
-      font-size: 8.5pt;
-      line-height: 1.26;
-      margin-top: 0.5pt;
-      margin-bottom: 1.5pt;
+      font-size: 8.6pt;
+      line-height: 1.28;
+      margin-top: 0.5px;
+      margin-bottom: 2px;
     }
 
     .project-links a {
       color: #000000;
       text-decoration: underline;
       text-decoration-thickness: 0.75px;
-      text-underline-offset: 2.5px;
+      text-underline-offset: 2px;
     }
 
     ul {
       list-style-type: disc;
-      padding-left: 13pt;
-      margin-top: 1pt;
+      padding-left: 16px;
+      margin-top: 1.5px;
       margin-bottom: 0;
     }
 
     li {
-      margin-bottom: 2.2pt;
-      font-size: 9.49pt;
-      line-height: 1.28;
+      margin-bottom: 2.5px;
+      font-size: 9.3pt;
+      line-height: 1.32;
       color: #000000;
     }
 
@@ -188,41 +194,47 @@
       color: #000000;
     }
 
+    .nw {
+      white-space: nowrap;
+    }
+
     /* EDUCATION */
     .edu-item {
-      margin-top: 1.5pt;
+      margin-top: 2px;
     }
 
     .edu-header {
-      display: block;
-      font-size: 9.49pt;
-      line-height: 1.26;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 9.5pt;
+      line-height: 1.3;
     }
 
     .edu-title {
-      font-size: 9.49pt;
+      font-size: 9.5pt;
       font-weight: 700;
       color: #000000;
     }
 
     .edu-date {
-      font-size: 9.0pt;
+      font-size: 9pt;
       white-space: nowrap;
       color: #000000;
     }
 
     .edu-location {
-      font-size: 9.0pt;
+      font-size: 9pt;
       font-style: italic;
-      margin-top: 0.5pt;
-      line-height: 1.26;
+      margin-top: 1px;
+      line-height: 1.28;
       color: #000000;
     }
 
     .edu-detail {
-      font-size: 9.0pt;
-      margin-top: 1pt;
-      line-height: 1.28;
+      font-size: 9pt;
+      margin-top: 1.5px;
+      line-height: 1.3;
       color: #000000;
     }
 
@@ -260,74 +272,17 @@
 
   <div class="header">
     <h1>Shubham Bhattacharya</h1>
-    <div class="subtitle">Software Engineer (SDE / SWE) - Backend &amp; Applied GenAI (TypeScript / Node.js)</div>
+    <div class="subtitle">Software Engineer (SDE / SWE) &mdash; Full-Stack, Backend &amp; GenAI (TypeScript)</div>
     <div class="contact">
       shubhambhattacharya107@gmail.com | +91-9155252394 | Vadodara, Gujarat, India<br>
       <a href="https://github.com/shubhambhattacharya-dev" target="_blank">github.com/shubhambhattacharya-dev</a> |
       <a href="https://linkedin.com/in/shubhambhattadev" target="_blank">linkedin.com/in/shubhambhattadev</a> |
       <a href="https://shubhambhattacharya.dev/" target="_blank">shubhambhattacharya.dev</a><br>
-      <span class="availability">Available: Paid Internship now | Full-time from Dec 2026 | Open to relocate / remote</span>
+      <span class="availability">Available: Full-time now &middot; Dec 2026 Grad &middot; Open to relocate / remote</span>
     </div>
   </div>
 
   <hr>
-
-  <h2 class="section-title">PROJECTS</h2>
-
-  <!-- PROJECT 1: PAYGUARD -->
-  <div class="project">
-    <div class="project-header">
-      <div class="project-title-line">
-        <span class="project-name">PayGuard - Deterministic Fiduciary Gateway for AI Agents</span> <span class="project-stack">(TypeScript Strict, Node.js, Next.js 15, PayPal Orders v2, Zod, Gemini, Groq, Vitest)</span> <span class="project-meta">| Solo | PayPal AI Global Hackathon | Oct-Nov 2026</span>
-      </div>
-    </div>
-    <div class="project-links">
-      <a href="https://github.com/shubhambhattacharya-dev/PayGuard" target="_blank">github.com/shubhambhattacharya-dev/PayGuard</a> |
-      <a href="https://payguard-pied.vercel.app/payments" target="_blank"><b>Live Demo</b></a>
-    </div>
-    <ul>
-      <li>Compile-time trust boundary - built branded <code>ApprovedForExecution</code> token inside <code>evaluatePolicy()</code>; orders <b>&gt;US$100</b> route to single-use signed QR HITL with TOCTOU re-verification.</li>
-      <li>Prompt-injection &amp; hallucination defense - byte-offset invoice grounding (<b>0% ungrounded tolerance</b>), <b>4-round</b> capped ReAct loop, and fail-closed rejection on malformed payloads.</li>
-      <li>Payment-grade resilience - PayPal OAuth2 caching, <b>401/429</b> retry/backoff, idempotency keys, and integer-cents double-entry ledger with concurrency locks; <b>124 Vitest tests + 18 golden evals</b> passing.</li>
-    </ul>
-  </div>
-
-  <!-- PROJECT 2: CONTRACTLENS -->
-  <div class="project">
-    <div class="project-header">
-      <div class="project-title-line">
-        <span class="project-name">ContractLens - Agentic Legal Contract Analyser</span> <span class="project-stack">(Next.js, TypeScript, Express, Redis, BM25, Gemini, Groq, SSE)</span> <span class="project-meta">| Solo | Sep-Oct 2026</span>
-      </div>
-    </div>
-    <div class="project-links">
-      <a href="https://github.com/shubhambhattacharya-dev/agentic-contract-analyser" target="_blank">github.com/shubhambhattacharya-dev/agentic-contract-analyser</a> |
-      <a href="https://agentic-contract-analyser-xbni.vercel.app/" target="_blank"><b>Live Demo</b></a> |
-      <a href="https://drive.google.com/file/d/1h2iWWa6FdUlG5-W3LTz8Pb-deQZiEhX6/view?usp=sharing" target="_blank"><b>Demo Video</b></a>
-    </div>
-    <ul>
-      <li>Deterministic citation verification - matches LLM quotes to exact document byte offsets; <b>unverified quotes rejected before render</b>.</li>
-      <li>Multi-document ReAct agent - cross-document loop analyzing up to <b>5 contracts</b> (<b>4-round</b> cap) + clause diff engine flagging numeric risk shifts.</li>
-      <li>Production test suite &amp; observability - <b>318 tests in CI</b> (unit + <b>36 Redis</b> rate-limit/integration tests), click-to-highlight UI, and Langfuse tracing.</li>
-    </ul>
-  </div>
-
-  <!-- PROJECT 3: RAG CHAT -->
-  <div class="project">
-    <div class="project-header">
-      <div class="project-title-line">
-        <span class="project-name">RAG Chat - Grounded Document Intelligence</span> <span class="project-stack">(Bun, Fastify, TypeScript, PostgreSQL, pgvector, BullMQ, Redis, Gemini, Groq, SSE)</span> <span class="project-meta">| Solo | Jul-Sep 2026</span>
-      </div>
-    </div>
-    <div class="project-links">
-      <a href="https://github.com/shubhambhattacharya-dev/RagChatBot" target="_blank">github.com/shubhambhattacharya-dev/RagChatBot</a> |
-      <a href="https://ragchatbot-5x9g.onrender.com/" target="_blank"><b>Live Demo</b></a>
-    </div>
-    <ul>
-      <li>Hybrid RAG retrieval - metadata + lexical (<code>tsvector</code>) + cosine-gated PostgreSQL pgvector (distance <b>0.5</b>): weak evidence is blocked and the system <b>refuses instead of hallucinating</b>.</li>
-      <li>Evaluation harness - <b>14/14 (100%) golden-set cases</b> passed (incl. adversarial refusal trap) + <b>235 tests</b> passed (2 skipped offline).</li>
-      <li>SSE streaming &amp; async ingestion - offloaded <b>10-30s</b> document parsing via BullMQ + Redis off the request path with Groq to Gemini failover.</li>
-    </ul>
-  </div>
 
   <h2 class="section-title">SKILLS</h2>
 
@@ -335,19 +290,75 @@
     <div class="skill-row"><span class="skill-cat">Languages:</span><span class="skill-val">TypeScript (Strict), JavaScript (Node.js, Bun), SQL, HTML/CSS</span></div>
     <div class="skill-row"><span class="skill-cat">Backend &amp; Data:</span><span class="skill-val">Node.js, Express, Fastify, Next.js, React, PostgreSQL, pgvector, Prisma, Redis, BullMQ, REST, SSE</span></div>
     <div class="skill-row"><span class="skill-cat">AI &amp; Evals:</span><span class="skill-val">Custom ReAct + Zod Tooling, Hybrid RAG (BM25 + pgvector), Byte-Offset Grounding, Prompt-Injection Defense, Golden Evals, Langfuse</span></div>
-    <div class="skill-row"><span class="skill-cat">Tests &amp; Infra:</span><span class="skill-val">Vitest &amp; Bun Test (unit + Redis integration), Golden-Set Evals, GitHub Actions CI/CD, Docker Compose, Vercel, Render, Sentry, Pino</span></div>
+    <div class="skill-row"><span class="skill-cat">Tests &amp; Infra:</span><span class="skill-val">Vitest &amp; Bun Test (370+ automated tests), Golden-Set Evals, Git, GitHub Actions CI/CD, Docker Compose, Vercel, Render, Pino</span></div>
     <div class="skill-row"><span class="skill-cat">Fundamentals:</span><span class="skill-val">Data Structures &amp; Algorithms, DBMS, OS, Networks</span></div>
+  </div>
+
+  <h2 class="section-title">PROJECTS</h2>
+
+  <!-- PROJECT 1: PAYGUARD -->
+  <div class="project">
+    <div class="project-header">
+      <div class="project-title-line">
+        <span class="project-name">PayGuard &mdash; AI Payment &amp; Policy Gateway</span> <span class="project-stack">(TypeScript, Node.js, Next.js 15, PostgreSQL, PayPal Orders v2, Zod, Gemini, Groq)</span> <span class="project-meta">&mdash; Oct&ndash;Nov 2026</span>
+      </div>
+    </div>
+    <div class="project-links">
+      <a href="https://github.com/shubhambhattacharya-dev/PayGuard" target="_blank">github.com/shubhambhattacharya-dev/PayGuard</a> |
+      <a href="https://pay-guard-ten.vercel.app/payments" target="_blank">Live Demo</a>
+    </div>
+    <ul>
+      <li><b>Policy-gated AI payments</b> &mdash; AI <span class="nw">invoice-to-PayPal</span> payouts require policy approval; orders &gt;US$100 route to <b><span class="nw">Human-in-the-Loop</span> (HITL) <span class="nw">single-use</span> QR approval</b> with <span class="nw">re-verification</span> before settlement.</li>
+      <li><b>Prompt-injection &amp; hallucination defense</b> &mdash; matches extracted invoice items to <b>exact source text positions</b> (rejects unverified claims), caps agent tool loops at 4 rounds, and fails closed on unsafe payloads.</li>
+      <li><b>Concurrency-safe ledger &amp; evals</b> &mdash; PayPal OAuth2 caching, 401/429 retry/backoff, idempotency keys, and <span class="nw">integer-cents</span> ledger with <b>PostgreSQL row locking (<span class="nw">SELECT FOR UPDATE</span>)</b>; <b>135 Vitest tests + 18/18 golden evals</b> passing.</li>
+    </ul>
+  </div>
+
+  <!-- PROJECT 2: RAG CHAT -->
+  <div class="project">
+    <div class="project-header">
+      <div class="project-title-line">
+        <span class="project-name">RAG Chat &mdash; Grounded Document Intelligence</span> <span class="project-stack">(Bun, Fastify, TypeScript, PostgreSQL, pgvector, BullMQ, Redis, Gemini, Groq, SSE)</span> <span class="project-meta">&mdash; Jul&ndash;Sep 2026</span>
+      </div>
+    </div>
+    <div class="project-links">
+      <a href="https://github.com/shubhambhattacharya-dev/RagChatBot" target="_blank">github.com/shubhambhattacharya-dev/RagChatBot</a> |
+      <a href="https://ragchatbot-5x9g.onrender.com/" target="_blank">Live Demo</a>
+    </div>
+    <ul>
+      <li><b>Hybrid RAG retrieval</b> &mdash; metadata + lexical (tsvector) + <span class="nw">cosine-gated</span> PostgreSQL pgvector (distance 0.5): weak evidence is blocked and the system <b>refuses instead of hallucinating</b>.</li>
+      <li><b>Evaluation harness</b> &mdash; <b><span class="nw">14-case</span> <span class="nw">in-repo</span> golden regression suite</b> (incl. adversarial refusal trap) + <b>235 unit/integration tests</b> passing.</li>
+      <li><b>SSE streaming &amp; async ingestion</b> &mdash; offloaded <span class="nw">10&ndash;30s</span> document parsing via BullMQ + Redis off the request path with Groq to Gemini failover.</li>
+    </ul>
+  </div>
+
+  <!-- PROJECT 3: DOCNOW -->
+  <div class="project">
+    <div class="project-header">
+      <div class="project-title-line">
+        <span class="project-name">DocNow &mdash; Telemedicine SaaS Platform</span> <span class="project-stack">(Next.js, React, JavaScript, Prisma, PostgreSQL, Clerk, Vonage WebRTC)</span> <span class="project-meta">&mdash; Feb&ndash;Mar 2026</span>
+      </div>
+    </div>
+    <div class="project-links">
+      <a href="https://github.com/shubhambhattacharya-dev/DocNow" target="_blank">github.com/shubhambhattacharya-dev/DocNow</a> |
+      <a href="https://docnow-zeta.vercel.app/" target="_blank">Live Demo</a>
+    </div>
+    <ul>
+      <li><b>Role-based scheduling &amp; RBAC</b> &mdash; specialty doctor discovery, verification workflows, and slot booking across <b>3 role portals</b> (Patient, Doctor, Admin).</li>
+      <li><b>Browser-based video consults</b> &mdash; live video calls (Vonage WebRTC) + credit wallet tracking <b>6 transaction types</b> for bookings, refunds, and doctor payouts.</li>
+    </ul>
   </div>
 
   <h2 class="section-title">EDUCATION</h2>
 
   <div class="edu-item">
     <div class="edu-header">
-      <span class="edu-title">Bachelor of Computer Applications (BCA)</span> | <span class="edu-date">Parul University | Expected Dec 2026</span>
+      <span class="edu-title">Bachelor of Computer Applications (BCA)</span>
+      <span class="edu-date">Parul University &middot; Dec 2026</span>
     </div>
     <div class="edu-location">Vadodara, Gujarat</div>
     <div class="edu-detail">
-      <b>CGPA: 8.13</b> | First Class with Distinction | Relevant: DBMS, OS, Networks, Software Engineering
+      <b>CGPA: 8.13</b> | First Class with Distinction &middot; Relevant: DBMS, OS, Networks, Software Engineering
     </div>
   </div>
 
